@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library | Richard Scarry</title>
+  <meta name="description" content="Explore the books, characters, and world of Richard Scarry.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="images/lowly-head.png" alt="Richard Scarry logo">
+      <span>Richard Scarry</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="about.html">About</a>
+      <a href="library.html" aria-current="page">Library</a>
+    </nav>
+  </header>
+  <main>
+    <h1 class="page-title">Library</h1>
+    <p class="library-intro">Pick a book to take a closer look.</p>
+    <div class="bookshelf library-shelf">
+      <img class="shelf-art shelf-art-left" src="images/father-and-mother-cat.webp" alt="Father and Mother Cat">
+      <button type="button" id="people" class="book first" data-description="Explore the jobs and everyday activities that keep Busytown moving, from growing food to building houses." aria-label="Read about What Do People Do All Day?">
+        <img src="images/people.png" alt="What Do People Do All Day?">
+      </button>
+      <button type="button" id="storybook" class="book" data-description="A colorful collection of stories, pictures, and things to discover, with familiar animal friends and everyday adventures." aria-label="Read about Best Storybook Ever">
+        <img src="images/storybook.png" alt="Best Storybook Ever">
+      </button>
+      <button type="button" id="wordbook" class="book last" data-description="Learn everyday words through playful pictures of familiar objects, places, and friendly characters." aria-label="Read about Best Little Word Book Ever!">
+        <img src="images/wordbook.png" alt="Best Little Word Book Ever!">
+      </button>
+      <img class="shelf-art shelf-art-right" src="images/MrFrumble.webp" alt="Mr. Frumble losing his hat">
+    </div>
+    <div class="bookshelf library-shelf">
+      <img class="shelf-art shelf-art-left" src="images/mr-fumble-5.webp" alt="Mr. Frumble in a red car">
+      <button type="button" class="book first" data-description="Take a ride through a world of cars, trucks, and wonderfully unusual vehicles. Look closely for tiny Goldbug along the way!" aria-label="Read about Cars and Trucks and Things That Go">
+        <img src="images/cars.png" alt="Cars and Trucks and Things That Go">
+      </button>
+      <button type="button" class="book" data-description="Busytown friends find themselves in one silly situation after another in this collection of funny, detail-filled stories." aria-label="Read about Funniest Storybook Ever!">
+        <img src="images/funniest.png" alt="Funniest Storybook Ever!">
+      </button>
+      <button type="button" class="book last" data-description="Follow Postman Pig on his delivery route and meet the neighbors who work at the police station, library, doctor’s office, and more." aria-label="Read about Postman Pig and His Busy Neighbors">
+        <img src="images/postman.png" alt="Postman Pig and His Busy Neighbors">
+      </button>
+      <img class="shelf-art shelf-art-right" src="images/pig-will-and-pig-wont.webp" alt="Pig Will and Pig Won’t">
+    </div>
+    <div class="bookshelf library-shelf">
+      <img class="shelf-art shelf-art-left" src="images/three-beggar.webp" alt="Three storybook characters in colorful coats">
+      <button type="button" class="book first" data-description="Friendly animal characters show how sharing, helping others, and remembering to say please and thank you make everyday life nicer." aria-label="Read about Please and Thank You Book">
+        <img src="images/manners.png" alt="Please and Thank You Book">
+      </button>
+      <button type="button" class="book" data-description="Meet the busy workers who keep Busytown running and discover the many different jobs they do." aria-label="Read about Busiest People Ever!">
+        <img src="images/busiest.png" alt="Busiest People Ever!">
+      </button>
+      <button type="button" class="book last" data-description="Travel beyond Busytown with a collection of animal adventures set in cities and countries around the world." aria-label="Read about Busy, Busy World">
+        <img src="images/world.png" alt="Busy, Busy World">
+      </button>
+      <img class="shelf-art shelf-art-right" src="images/Sam-and-Dudley.webp" alt="Sam and Dudley">
+    </div>
+  </main>
+  <footer class="site-footer">
+    <a class="footer-name" href="index.html">Richard Scarry</a>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="library.html" aria-current="page">Library</a>
+    </nav>
+  </footer>
+  <dialog id="book-window" aria-labelledby="book-title" aria-describedby="book-description">
+    <button id="close-book" aria-label="Close book details">Close ×</button>
+    <img id="book-picture" src="images/people.webp" alt="">
+    <h2 id="book-title"></h2>
+    <p id="book-description"></p>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
