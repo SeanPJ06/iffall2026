@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Richard Scarry</title>
+    <meta name="description" content="Explore the books, characters, and world of Richard Scarry.">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html">
+        <img src="images/lowly-head.png" alt="">
+        <span>Richard Scarry</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="about.html" aria-current="page">About</a>
+        <a href="library.html">Library</a>
+        <a href="citations.html">Citations</a>
+      </nav>
+    </header>
+    <main>
+      <h1 class="page-title">About</h1>
+      <section class="about-layout">
+        <img class="portrait" src="images/richard.png" alt="Portrait of Richard Scarry">
+        <div class="biography">
+          <h2>Meet the Busiest Man</h2>
+          <h3>Career</h3>
+          <p>Richard Scarry (1919–1994) was an American author and illustrator born in Boston, Massachusetts. He studied at the city’s Museum of Fine Arts School before serving in the U.S. Army during World War II, where he drew maps and designed graphics.</p>
+          <p>After the war, he pursued illustration in New York and began working on children’s books. His early projects included Little Golden Books and stories by other authors, including his wife, Patricia Murphy.</p>
+          <p>In 1963, <em>Best Word Book Ever</em> brought his busy picture-book world to a wider audience. Its labeled illustrations made learning words an adventure. Books such as <em>What Do People Do All Day?</em> (1968) and <em>Cars and Trucks and Things That Go</em> (1974) continued to turn everyday life into something worth exploring.</p>
+          <h3 class="personal">A World of Little Details</h3>
+          <p>In Busytown, animals run shops, deliver mail, build houses, and go about their day. Huckle Cat and Lowly Worm make these ordinary adventures feel wonderfully familiar. A tiny vehicle, a funny expression, or an unexpected character can turn a single page into a story of its own.</p>
+          <p>Scarry’s family moved to Switzerland in 1968. The buildings and landscapes around him became part of his illustrated world, bringing a little of his surroundings into Busytown’s streets.</p>
+          <h3 class="personal">Still Busy Today</h3>
+          <p>Scarry died in 1994, but his stories continue to introduce new readers to the people, places, and jobs around them. His son Huck has also written and illustrated books featuring these familiar characters, keeping the family’s picture-book world growing.</p>
+          <p class="biography-source">
+            <a href="citations.html">View Sources and Image Credits</a>
+          </p>
+        </div>
+        <button class="worm-button tall-lowly" type="button" aria-label="Say hello to Lowly Worm" aria-expanded="false">
+          <img src="images/lowly.png" alt="Lowly Worm standing tall">
+          <span class="worm-message" aria-live="polite"></span>
+        </button>
+      </section>
+      <div class="apple-road">
+        <svg class="road-line" viewBox="0 0 1200 50" preserveAspectRatio="none" aria-hidden="true">
+          <path id="car-path" d="M-300 25 L0 25 Q100 55 200 32 T400 30 T600 28 T800 30 T1000 27 T1200 25 L1500 25" fill="none" stroke="black" stroke-width="1.6"/>
+        </svg>
+        <svg class="driving-apple" viewBox="190 120 340 437" role="img" aria-label="An apple car driving along the road">
+          <defs>
+            <clipPath id="car-outline">
+              <rect x="200" y="140" width="320" height="383"/>
+              <ellipse cx="291" cy="528" rx="26" ry="26"/>
+              <ellipse cx="395" cy="533" rx="29" ry="24"/>
+              <path d="M310 516 L343 506 L346 527 L315 532 Z M414 507 L442 500 L437 528 L419 538 Z"/>
+            </clipPath>
+          </defs>
+          <image href="images/apple-car.png" width="720" height="720" clip-path="url(#car-outline)"/>
+        </svg>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <a class="footer-name" href="index.html">Richard Scarry</a>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="library.html">Library</a>
+        <a href="citations.html">Citations</a>
+      </nav>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
